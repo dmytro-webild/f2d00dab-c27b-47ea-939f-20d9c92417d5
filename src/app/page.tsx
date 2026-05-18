@@ -47,7 +47,7 @@ export default function LandingPage() {
       buttons={[
         { text: "Get Started", href: "#pricing" },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/man-watching-streaming-service-his-laptop_23-2149047354.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/man-watching-streaming-service-his-laptop_23-2149047354.jpg?_wi=1"
       imageAlt="StreamX IPTV Interface"
     />
   </div>
@@ -69,11 +69,11 @@ export default function LandingPage() {
       useInvertedBackground={false}
       features={[
         {
-          title: "Ultra HD Streaming",          description: "Crisp 4K resolution on every channel.",          phoneOne: { imageSrc: "http://img.b2bpic.net/free-photo/tablet-movie-elements_23-2147775699.jpg", imageAlt: "tablet streaming ui" },
+          title: "Ultra HD Streaming",          description: "Crisp 4K resolution on every channel.",          phoneOne: { imageSrc: "http://img.b2bpic.net/free-photo/tablet-movie-elements_23-2147775699.jpg?_wi=1", imageAlt: "tablet streaming ui" },
           phoneTwo: { imageSrc: "http://img.b2bpic.net/free-photo/music-video-player-multimedia-concept_53876-122532.jpg", imageAlt: "tablet streaming ui" },
         },
         {
-          title: "Global Coverage",          description: "Access channels from over 150 countries.",          phoneOne: { imageSrc: "http://img.b2bpic.net/free-photo/black-young-person-browses-laptop-phone-green-screen_482257-126387.jpg", imageAlt: "tablet streaming ui" },
+          title: "Global Coverage",          description: "Access channels from over 150 countries.",          phoneOne: { imageSrc: "http://img.b2bpic.net/free-photo/black-young-person-browses-laptop-phone-green-screen_482257-126387.jpg?_wi=1", imageAlt: "tablet streaming ui" },
           phoneTwo: { imageSrc: "http://img.b2bpic.net/free-photo/back-view-man-holding-smartphone_23-2150167326.jpg", imageAlt: "tablet streaming ui" },
         },
         {
@@ -129,10 +129,10 @@ export default function LandingPage() {
       useInvertedBackground={false}
       testimonials={[
         { id: "t1", name: "John Doe", handle: "@johndoe", testimonial: "The best IPTV I have ever used. Zero buffering!", imageSrc: "http://img.b2bpic.net/free-photo/digital-nomad-working-remotly-their-project_23-2149241820.jpg", imageAlt: "User" },
-        { id: "t2", name: "Sarah Smith", handle: "@sarah_s", testimonial: "Huge channel selection. I love the sports options.", imageSrc: "http://img.b2bpic.net/free-photo/man-watching-streaming-service-his-laptop_23-2149047354.jpg", imageAlt: "User" },
+        { id: "t2", name: "Sarah Smith", handle: "@sarah_s", testimonial: "Huge channel selection. I love the sports options.", imageSrc: "http://img.b2bpic.net/free-photo/man-watching-streaming-service-his-laptop_23-2149047354.jpg?_wi=2", imageAlt: "User" },
         { id: "t3", name: "Mike Ross", handle: "@mike_r", testimonial: "Reliable and great customer service.", imageSrc: "http://img.b2bpic.net/free-photo/optical-fiber-background_23-2149301530.jpg", imageAlt: "User" },
-        { id: "t4", name: "Anna Lee", handle: "@annalee", testimonial: "Fast activation and excellent picture quality.", imageSrc: "http://img.b2bpic.net/free-photo/tablet-movie-elements_23-2147775699.jpg", imageAlt: "User" },
-        { id: "t5", name: "David Brown", handle: "@dbrown", testimonial: "Perfect for watching live football games.", imageSrc: "http://img.b2bpic.net/free-photo/black-young-person-browses-laptop-phone-green-screen_482257-126387.jpg", imageAlt: "User" },
+        { id: "t4", name: "Anna Lee", handle: "@annalee", testimonial: "Fast activation and excellent picture quality.", imageSrc: "http://img.b2bpic.net/free-photo/tablet-movie-elements_23-2147775699.jpg?_wi=2", imageAlt: "User" },
+        { id: "t5", name: "David Brown", handle: "@dbrown", testimonial: "Perfect for watching live football games.", imageSrc: "http://img.b2bpic.net/free-photo/black-young-person-browses-laptop-phone-green-screen_482257-126387.jpg?_wi=2", imageAlt: "User" },
       ]}
       title="Loved by Our Users"
       description="See why thousands trust StreamX."
