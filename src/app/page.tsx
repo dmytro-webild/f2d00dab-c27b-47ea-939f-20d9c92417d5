@@ -62,7 +62,7 @@ export default function LandingPage() {
           href: "#pricing",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/man-watching-streaming-service-his-laptop_23-2149047354.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/man-watching-streaming-service-his-laptop_23-2149047354.jpg?_wi=1"
       imageAlt="StreamX IPTV Interface"
     />
   </div>
@@ -94,24 +94,24 @@ export default function LandingPage() {
           title: "Ultra HD Streaming",
           description: "Crisp 4K resolution on every channel.",
           phoneOne: {
-            imageSrc: "http://img.b2bpic.net/free-photo/tablet-movie-elements_23-2147775699.jpg",
+            imageSrc: "http://img.b2bpic.net/free-photo/tablet-movie-elements_23-2147775699.jpg?_wi=1",
           },
           phoneTwo: {
             imageSrc: "http://img.b2bpic.net/free-photo/music-video-player-multimedia-concept_53876-122532.jpg",
           },
-          imageSrc: "http://img.b2bpic.net/free-photo/man-watching-streaming-service-his-laptop_23-2149047354.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/man-watching-streaming-service-his-laptop_23-2149047354.jpg?_wi=2",
           imageAlt: "tablet streaming ui",
         },
         {
           title: "Global Coverage",
           description: "Access channels from over 150 countries.",
           phoneOne: {
-            imageSrc: "http://img.b2bpic.net/free-photo/black-young-person-browses-laptop-phone-green-screen_482257-126387.jpg",
+            imageSrc: "http://img.b2bpic.net/free-photo/black-young-person-browses-laptop-phone-green-screen_482257-126387.jpg?_wi=1",
           },
           phoneTwo: {
             imageSrc: "http://img.b2bpic.net/free-photo/back-view-man-holding-smartphone_23-2150167326.jpg",
           },
-          imageSrc: "http://img.b2bpic.net/free-photo/optical-fiber-background_23-2149301530.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/optical-fiber-background_23-2149301530.jpg?_wi=1",
           imageAlt: "tablet streaming ui",
         },
         {
@@ -123,7 +123,7 @@ export default function LandingPage() {
           phoneTwo: {
             imageSrc: "http://img.b2bpic.net/free-photo/closeup-couple-holding-digital-tablet-with-green-screen-watching-webinar-talking_482257-40867.jpg",
           },
-          imageSrc: "http://img.b2bpic.net/free-photo/crop-male-using-laptop-drawing-tablet_23-2147826878.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/crop-male-using-laptop-drawing-tablet_23-2147826878.jpg?_wi=1",
           imageAlt: "tablet streaming ui",
         },
       ]}
@@ -238,7 +238,7 @@ export default function LandingPage() {
           name: "Sarah Smith",
           handle: "@sarah_s",
           testimonial: "Huge channel selection. I love the sports options.",
-          imageSrc: "http://img.b2bpic.net/free-photo/man-watching-streaming-service-his-laptop_23-2149047354.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/man-watching-streaming-service-his-laptop_23-2149047354.jpg?_wi=3",
           imageAlt: "Digital nomad working remotly on their project",
         },
         {
@@ -246,7 +246,7 @@ export default function LandingPage() {
           name: "Mike Ross",
           handle: "@mike_r",
           testimonial: "Reliable and great customer service.",
-          imageSrc: "http://img.b2bpic.net/free-photo/optical-fiber-background_23-2149301530.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/optical-fiber-background_23-2149301530.jpg?_wi=2",
           imageAlt: "Digital nomad working remotly on their project",
         },
         {
@@ -254,7 +254,7 @@ export default function LandingPage() {
           name: "Anna Lee",
           handle: "@annalee",
           testimonial: "Fast activation and excellent picture quality.",
-          imageSrc: "http://img.b2bpic.net/free-photo/tablet-movie-elements_23-2147775699.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/tablet-movie-elements_23-2147775699.jpg?_wi=2",
           imageAlt: "Digital nomad working remotly on their project",
         },
         {
@@ -262,7 +262,7 @@ export default function LandingPage() {
           name: "David Brown",
           handle: "@dbrown",
           testimonial: "Perfect for watching live football games.",
-          imageSrc: "http://img.b2bpic.net/free-photo/black-young-person-browses-laptop-phone-green-screen_482257-126387.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/black-young-person-browses-laptop-phone-green-screen_482257-126387.jpg?_wi=2",
           imageAlt: "Digital nomad working remotly on their project",
         },
       ]}
@@ -292,7 +292,7 @@ export default function LandingPage() {
           content: "Works on Smart TV, Firestick, Android, and PC.",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/crop-male-using-laptop-drawing-tablet_23-2147826878.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/crop-male-using-laptop-drawing-tablet_23-2147826878.jpg?_wi=2"
       mediaAnimation="slide-up"
       title="Common Questions"
       description="Find quick answers to your queries."
